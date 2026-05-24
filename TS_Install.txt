@@ -1,0 +1,47 @@
+
+npm init
+npm install typescript --save-dev
+
+"scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "watch": "tsc -w"
+  },
+
+npm run watch
+============= en el HTML =======================
+<script type="module" src="src/app1.js"></script> ; //
+El navegador descarga el script en segundo plano mientras sigue leyendo y dibujando el HTML.
+No ejecuta el script hasta que todo el HTML ha sido completamente procesado y analizado.
+
+PUEDE IR DENTRO DEL HEAD
+==============================================
+
+------------------- tsconfig.json -----------------
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // Environment Settings
+    "module": "esnext",
+    "target": "esnext",
+    "types": [],
+
+    // Other Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Recommended Options
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": false,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true
+  }
+}
